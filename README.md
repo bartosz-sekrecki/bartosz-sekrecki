@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Bartosz
 
-<!--
-**bartosz-sekrecki/bartosz-sekrecki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am learning frontend development with React / JavaScript and building my skills through AI-assisted development.
 
-Here are some ideas to get you started:
+I am interested in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React / JavaScript
+- product logic
+- AI-assisted development
+- debugging
+- learning fast
+- building useful tools
+
+I am also working on a private AI-assisted SaaS product, but I do not publish its source code or detailed product logic because it is a commercial project.
+
+## Current focus
+
+- React basics
+- Git basics
+- building small demo projects
+- improving my English for technical communication
+- learning how to work in a real product team
